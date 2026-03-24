@@ -1,0 +1,4 @@
+interface:
+  display_name: "Catalog Perf & A11y Audit"
+  short_description: "Audit catalog pages for performance and accessibility"
+  default_prompt: "Audit a local catalog page: take full-page screenshot, count products, check DevTools console/network/perf, note perf/a11y issues, and file a GitHub issue with screenshots."
